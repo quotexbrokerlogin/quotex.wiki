@@ -111,7 +111,7 @@ Langkah pertama yang perlu dilakukan adalah mengakses situs resmi Quotex dan mul
 
 Setelah formulir pendaftaran diisi, langkah berikutnya adalah melakukan verifikasi akun. Proses verifikasi ini bertujuan untuk memastikan bahwa informasi yang diberikan oleh calon trader adalah valid dan akurat. Biasanya, verifikasi dilakukan dengan mengirimkan dokumen identitas seperti KTP atau SIM.
 
-Setelah akun diverifikasi, calon trader dapat melakukan deposit dana ke akun trading mereka. [Quotex ](https://quotexbrokerlogin.com/id.html) Broker menyediakan berbagai metode pembayaran yang aman dan nyaman, sehingga para trader dapat memilih sesuai dengan preferensi masing-masing.
+Setelah akun diverifikasi, calon trader dapat melakukan deposit dana ke akun trading mereka. Quotex Broker menyediakan berbagai metode pembayaran yang aman dan nyaman, sehingga para trader dapat memilih sesuai dengan preferensi masing-masing.
 
 Dengan akun trading Quotex yang sudah aktif dan dana yang sudah di deposit, para trader siap memulai petualangan trading online mereka. Platform Quotex menawarkan berbagai instrumen trading seperti forex, komoditas, saham, dan indeks, serta beragam fitur analisis dan grafik yang membantu para trader dalam pengambilan keputusan.
 
